@@ -37,7 +37,6 @@ const Footer = () => {
 
   return (
     <footer className="relative bg-gray-700 text-white overflow-hidden mt-16 border-t border-gray-200 transition-colors duration-300">
-      
       {/* Animated Background Glow */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-30">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-500 rounded-full blur-3xl opacity-10 animate-float"></div>
@@ -49,7 +48,6 @@ const Footer = () => {
 
       <div className="relative max-w-7xl mx-auto px-6 py-16 z-10">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-
           {/* Brand Section */}
           <div className="animate-fadeInUp">
             <div className="flex items-center gap-3 mb-6">
@@ -74,7 +72,9 @@ const Footer = () => {
             </div>
 
             <p className="text-sm leading-relaxed text-white mb-6 transition-colors duration-300">
-              Providing fun and happy learning for little learners, helping them grow and explore every day. We help children learn, play, and discover new things every day.
+              Providing fun and happy learning for little learners, helping them
+              grow and explore every day. We help children learn, play, and
+              discover new things every day.
             </p>
 
             {/* Social Icons */}
@@ -91,7 +91,7 @@ const Footer = () => {
                   <div
                     className={`absolute inset-0 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-md ${social.color.replace(
                       "hover:",
-                      ""
+                      "",
                     )}`}
                   ></div>
                   <span className="relative z-10">{social.icon}</span>
@@ -111,6 +111,7 @@ const Footer = () => {
               {[
                 { label: "About Us", href: "/about" },
                 { label: "Admissions", href: "/admission" },
+                { label: "Notices", href: "/notice" },
                 { label: "Gallery", href: "/gallery" },
                 { label: "Contact Us", href: "/contact" },
               ].map((item, index) => (
